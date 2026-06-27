@@ -1,0 +1,14 @@
+0000000000000000000000000000000000000000 cb36f9722c5b56020a8c767406ff85f033ced1a7 TicketBari Builder <ticketbari@example.local> 1782380709 +0600	commit (initial): chore: scaffold TicketBari project metadata
+cb36f9722c5b56020a8c767406ff85f033ced1a7 b1742106d4875a3bdd7e54347f4bdbc3c64831cb TicketBari Builder <ticketbari@example.local> 1782380709 +0600	commit: feat(client): build TicketBari React app shell and workflows
+b1742106d4875a3bdd7e54347f4bdbc3c64831cb fe9b0cf5410fc9cd9caa61626b70dcf40cf75182 TicketBari Builder <ticketbari@example.local> 1782380709 +0600	commit: style(client): add responsive TicketBari visual system
+fe9b0cf5410fc9cd9caa61626b70dcf40cf75182 ca33f92188dc0da1813a7e7327fc19d16f5652a2 TicketBari Builder <ticketbari@example.local> 1782380710 +0600	commit: chore(server): configure backend package and environment template
+ca33f92188dc0da1813a7e7327fc19d16f5652a2 e11dbc4a9f6b9ed4f5fe19c30d61826130e2fd5f TicketBari Builder <ticketbari@example.local> 1782380710 +0600	commit: feat(server): add database, auth, and error middleware
+e11dbc4a9f6b9ed4f5fe19c30d61826130e2fd5f b822988cffc69c6fd0edc20ca7b4e0bcf76e0b36 TicketBari Builder <ticketbari@example.local> 1782380711 +0600	commit: feat(server): add Mongo models for users tickets bookings transactions
+b822988cffc69c6fd0edc20ca7b4e0bcf76e0b36 2a88516c525ab698071a9860104518d4003675fe TicketBari Builder <ticketbari@example.local> 1782380712 +0600	commit: feat(server): add authentication and ticket APIs
+2a88516c525ab698071a9860104518d4003675fe 05141790506f163bae354c7f8a5b0a2f16e455a1 TicketBari Builder <ticketbari@example.local> 1782380712 +0600	commit: feat(server): add booking and payment APIs
+05141790506f163bae354c7f8a5b0a2f16e455a1 fcb61e25e56d7b866d32cb5e621281264e8a1c23 TicketBari Builder <ticketbari@example.local> 1782380712 +0600	commit: feat(server): add admin and image upload APIs
+fcb61e25e56d7b866d32cb5e621281264e8a1c23 cc34bd21422d766c1757114e9449812e22e012d3 TicketBari Builder <ticketbari@example.local> 1782380713 +0600	commit: feat(server): wire Express app and seed data
+cc34bd21422d766c1757114e9449812e22e012d3 faea4c65b9a61719de69e0a563b5cf302ab50a45 TicketBari Builder <ticketbari@example.local> 1782380713 +0600	commit: test(server): add integration verification script
+faea4c65b9a61719de69e0a563b5cf302ab50a45 5d957519dbd47bb7eecfc882b17621e6356fed22 TicketBari Builder <ticketbari@example.local> 1782380713 +0600	commit: docs: add README deployment guide and checklist
+5d957519dbd47bb7eecfc882b17621e6356fed22 cb7dc4be5b1a32b68a459fa1b1dd98219059888e TicketBari Builder <ticketbari@example.local> 1782380714 +0600	commit: chore: add commit and push helper script
+cb7dc4be5b1a32b68a459fa1b1dd98219059888e cb7dc4be5b1a32b68a459fa1b1dd98219059888e TicketBari Builder <ticketbari@example.local> 1782380714 +0600	Branch: renamed refs/heads/master to refs/heads/main
